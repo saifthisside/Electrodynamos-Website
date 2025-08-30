@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Electrodynamos — Premium Drones & Solutions</title>
+  <meta name="description" content="Electrodynamos — Premium drone technology, robotics & IoT solutions." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Electrodynamos" class="logo-img" onerror="this.style.display='none'">
+        <span class="brand-text"></span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="contact.html">Contact</a>
+        
+      </nav>
+
+      <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu hidden">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="assets/hero.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="kicker">Innovation • Automation • Intelligence</div>
+      <h1>Building Intelligent Systems for Tomorrow</h1>
+      <p class="lead">Pioneering innovation across electronics, robotics, and IoT, enabling smarter, more connected futures.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-solid">Explore Products</a>
+        <a href="#contact" class="btn-ghost">Talk to Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Products</h2>
+      </div>
+
+      <div id="productGrid" class="product-grid" aria-live="polite">
+        <!-- JS will inject product cards here -->
+      </div>
+
+      <div class="products-footer">
+        <button id="loadMore" class="btn-outline">Load more</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section">
+    <div class="container two-col">
+      <div>
+        <h3>Why Electrodynamos?</h3>
+        <p class="muted">Electrodynamos is a technology company dedicated to designing and developing cutting-edge electronics, robotics, IoT solutions, and smart devices. With a commitment to precision, innovation, and reliability, we transform ideas into practical, scalable technologies that empower industries, startups, and individuals. Our expertise spans robotics automation, smart communication systems, and advanced electronics, making us a trusted partner for futuristic solutions.</p>
+        <ul class="feature-list">
+          <li>Industrial-grade components & testing</li>
+          <li>OTA updates, secure comms & analytics</li>
+          <li>Prototype → Manufacturing-ready files</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <img src="" alt="Feature visual" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h3>Contact Us</h3>
+      <p class="muted">Email: electrodynamoshere1@gmail.com · </p>
+      <form id="contactForm" class="contact-form" onsubmit="submitContact(event)">
+        <input name="name" type="text" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Your email" required>
+        <textarea name="message" placeholder="Message" rows="5" required></textarea>
+        <button class="btn-solid" type="submit">Send Message</button>
+      </form>
+      <a href="electrodynamoshere1@gmail.com">📧 electrodynamoshere1@gmail.com</a>
+
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2025 Electrodynamos</div>
+      <div class="muted">Built with Precision and Passion in India</div>
+    </div>
+  <footer>
+  <div class="footer-content" style="display:flex; align-items:center; justify-content:center; gap:10px; padding:20px; background:#111; color:#fff; font-family:sans-serif;">
+    <img src="assets/msme-logo.png" alt="MSME Logo" style="height:40px; width:auto;">
+    <span style="font-size:14px;">Registered under MSME, Government of India</span>
+  </div>
+</footer>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
